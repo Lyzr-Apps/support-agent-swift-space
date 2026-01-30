@@ -1,0 +1,64 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697c085fbc6eb6293f5586c7",
+  "agent_purpose": "assistant",
+  "description": "Customer support agent that answers queries using website knowledge base with friendly, professional tone",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources_used": [
+        "any"
+      ],
+      "confidence_level": "string",
+      "suggested_follow_ups": [
+        "string"
+      ],
+      "needs_escalation": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hi there! To reset your password, please look for the 'Forgot Password' or 'Reset Password' option on the login page of the website or application. Click this option, then follow the on-screen instructions\u2014usually, you'll need to enter your registered email address to receive a password reset link. If you have any trouble locating this feature or if you don't receive the reset email, feel free to let me know and I'll be happy to assist further!",
+      "sources_used": [],
+      "confidence_level": "medium",
+      "suggested_follow_ups": [
+        "I can't find the reset password option\u2014where is it located?",
+        "What should I do if I don't receive the password reset email?",
+        "Can you guide me through the reset process step-by-step?"
+      ],
+      "needs_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T13:19:41Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-30T01:25:36.378414",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hi there! To reset your password, please look for the 'Forgot Password' or 'Reset Password' option on the login page of the website or application. Click this option, then follow the on-screen instructions\u2014usually, you'll need to enter your registered email address to receive a password reset link. If you have any trouble locating this feature or if you don't receive the reset email, feel free to let me know and I'll be happy to assist further!",
+      "sources_used": [],
+      "confidence_level": "medium",
+      "suggested_follow_ups": [
+        "I can't find the reset password option\u2014where is it located?",
+        "What should I do if I don't receive the password reset email?",
+        "Can you guide me through the reset process step-by-step?"
+      ],
+      "needs_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T13:19:41Z"
+    }
+  },
+  "test_passed": true
+}

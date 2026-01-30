@@ -1,0 +1,67 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "697c085fbc6eb6293f5586c7",
+      "agent_name": "Customer Support Agent",
+      "agent_type": "Single",
+      "description": "Answers customer queries by searching website content, provides accurate responses with friendly tone, handles follow-up questions with conversation memory",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "697c084ffd1daac38e53b971",
+      "rag_name": "customersupportknowledgebaseru1x",
+      "features": [
+        "KNOWLEDGE_BASE",
+        "MEMORY"
+      ],
+      "trigger": "Send button on Chat Interface"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "697c084ffd1daac38e53b971",
+      "rag_name": "customersupportknowledgebaseru1x",
+      "name": "Customer Support Knowledge Base",
+      "description": "Website content knowledge base for customer support queries",
+      "linked_agents": ["697c085fbc6eb6293f5586c7"]
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {
+        "id": "customer_input",
+        "type": "Input",
+        "label": "Customer Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "support_agent",
+        "type": "Agent",
+        "label": "Customer Support Agent",
+        "nodeCategory": "agent",
+        "agent_id": "697c085fbc6eb6293f5586c7"
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "customer_input",
+        "target": "support_agent"
+      },
+      {
+        "source": "support_agent",
+        "target": "response_output"
+      }
+    ]
+  },
+  "created_at": "2026-01-30T00:00:00Z",
+  "last_updated": "2026-01-30T00:00:00Z"
+}
